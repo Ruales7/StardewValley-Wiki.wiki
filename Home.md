@@ -1,1 +1,1 @@
-wiki do projeto
+Esta Wiki é referente ao projeto "Stardew Valley Wiki", solicitado pela professora Aline Brito para a matéria de "Programação de Dispositivos Móveis". Como o próprio nome diz, o intuito da aplicação é a criação de uma wiki para o jogo Stardew Valley, reunindo de forma intuitiva e simples alguns dos principais pontos do jogo: Personagens, Animais, Locais, Estações e Eventos. Toda a programação do trabalho foi feito através do Android Studio, utilizando Java. O design gráfico foi desenvolvido através do Canva.
